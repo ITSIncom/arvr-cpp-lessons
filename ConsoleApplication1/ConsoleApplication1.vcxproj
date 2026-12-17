@@ -141,8 +141,13 @@
   <ItemGroup>
     <ClCompile Include="AnnoBisestile.cpp" />
     <ClCompile Include="Calcolatrice.cpp" />
+    <ClCompile Include="CicloFor.cpp" />
+    <ClCompile Include="CicloWhile.cpp" />
     <ClCompile Include="EquazioneSecondoGrado.cpp" />
+    <ClCompile Include="FightingSystem.cpp" />
+    <ClCompile Include="Media.cpp" />
     <ClCompile Include="MinoreMaggiore.cpp" />
+    <ClCompile Include="NumeriArray.cpp" />
     <ClCompile Include="NumeriPrimi.cpp" />
     <ClCompile Include="OrdineAlfabetico.cpp" />
   </ItemGroup>

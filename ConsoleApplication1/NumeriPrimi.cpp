@@ -3,7 +3,7 @@
 #include <iostream>
 #include <math.h>
 
-int main()
+int numeri_primi()
 {
 	int numero;
 
@@ -24,10 +24,9 @@ int main()
 	}
 	else
 	{
-		int divisore = 3;
 		int limit = sqrt(numero);
 
-		while (divisore <= limit)
+		for (int divisore = 3; divisore <= limit; divisore += 2)
 		{
 			if ((numero % divisore) == 0)
 			{
@@ -35,8 +34,6 @@ int main()
 
 				return 0;
 			}
-
-			divisore = divisore + 2;
 		}
 
 		printf("Il numero %d e' primo.", numero);
